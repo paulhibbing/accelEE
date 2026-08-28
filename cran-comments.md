@@ -7,7 +7,10 @@ This version of 'accelEE' is being submitted to address an earlier failure on Fe
 
 * Local Windows 11 install, R 4.5.3
 * win-builder (devel and release)
+* Windows Server 2022 x64, R-devel (on R-hub)
+* macOS Sequoia 15.7.9, R-devel (on R-hub)
 * Ubuntu Linux 24.04.4 LTS, R-devel (on R-hub)
+* Fedora Linux 42 (Container Image), R-devel (on R-hub)
 
 
 ## R CMD check results
@@ -15,19 +18,23 @@ This version of 'accelEE' is being submitted to address an earlier failure on Fe
 0 errors | 0 warnings | 1 note
 
 
-* checking CRAN incoming feasibility ... [20s] NOTE (20.3s)
+* checking CRAN incoming feasibility ... NOTE
   Maintainer: 'Paul R. Hibbing <paulhibbing@gmail.com>'
-   
-  New submission
-   
-  Package was archived on CRAN
-   
-  CRAN repository db overrides:
-    X-CRAN-Comment: Archived on 2026-06-29 as issues were not corrected in time.
-
-Possibly misspelled words in DESCRIPTION:
-  Ellingson (14:8)
-  al (13:8, 14:21)
-  et (13:5, 14:18)
   
-  [This is a new submission. The possibly-misspelled words are false positives.]
+  New submission
+  
+  Package was archived on CRAN
+  
+  Possibly misspelled words in DESCRIPTION:
+    Accelerometry (3:40)
+    Ellingson (14:30)
+    al (13:19, 14:43)
+    et (13:16, 14:40)
+  
+  CRAN repository db overrides: X-CRAN-Comment: Archived on 2026-06-29 as issues were not corrected in time.
+
+
+## Responses/notes:  
+
+* This is a resubmission of the previously-archived package, as described above.
+* The possibly-misspelled words are false positives.
